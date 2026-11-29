@@ -11,7 +11,13 @@ Sviluppatore web in Italia. Costruisco siti, web app e strumenti su misura — d
 
 ## Progetti
 
-I repository sono privati; su richiesta condivido dettagli e demo.
+La maggior parte dei repository è privata; su richiesta condivido dettagli e demo. Alcuni plugin WordPress sono invece open source:
+
+- **[Auto Redirect Cleaner](https://github.com/AngeloOnAir/auto-redirect-cleaner)** — analizza e ottimizza i redirect gestiti da Rank Math.
+- **[Cross-posting Cards](https://github.com/AngeloOnAir/cross-posting-cards)** — blocco Gutenberg per card di cross-posting con integrazione ACF.
+- **[Pulizia Automatica Articoli](https://github.com/AngeloOnAir/pulizia-automatica-articoli)** — pulizia programmata del database WordPress.
+
+Altri progetti privati:
 
 - **Tracky** — media tracker self-hosted in italiano (serie TV, anime, film, giochi, libri). React · PWA · import/export JSON compatibile con TV Time.
 - **CRM Manager** — gestionale custom per il flusso di lavoro.
@@ -35,4 +41,4 @@ I repository sono privati; su richiesta condivido dettagli e demo.
 
 ---
 
-*I repository dei progetti sono privati. Per collaborazioni o demo, scrivimi.*
+*I repository dei progetti sono in gran parte privati. Per collaborazioni o demo, scrivimi; i plugin WordPress sono pubblici su GitHub.*
