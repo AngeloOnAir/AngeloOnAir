@@ -2,7 +2,7 @@
 
 # Ciao, sono Angelo Cicchiello 👋
 
-**Sviluppatore front-end e consulente digitale freelance, in Italia.**
+**Sviluppatore front-end e consulente digitale, in Italia.**
 Costruisco siti, web app e strumenti su misura, con attenzione a performance, SEO e accessibilità.
 
 [![Sito](https://img.shields.io/badge/Sito-angelocicchiello.dev-0C1222?style=for-the-badge&logo=googlechrome&logoColor=white)](https://angelocicchiello.dev)
@@ -61,8 +61,6 @@ La maggior parte dei repository è privata; su richiesta condivido dettagli e de
 **Infrastruttura**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-
-Gestisco in autonomia la mia infrastruttura self-hosted (CapRover su VPS), con attenzione a sicurezza e manutenzione.
 
 ## 🤝 Lavoriamo insieme
 
